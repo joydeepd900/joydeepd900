@@ -1,13 +1,13 @@
 # Hi there, I'm Joy! 👋
 
-[cite_start]I am a first-year **B.Tech student at VIT Bhopal University**, specializing in **Cybersecurity and Digital Forensics**[cite: 1, 34]. I am passionate about exploring the intersection of software development and network security.
+I am a first-year **B.Tech student at VIT Bhopal University**, specializing in **Cybersecurity and Digital Forensics**. I am passionate about exploring the intersection of software development and network security.
 
-- [cite_start]🏫 **Institution:** VIT Bhopal University [cite: 1]
+- 🏫 **Institution:** VIT Bhopal University 
 - 💻 **Major:** Computer Science and Engineering (Cybersecurity & Digital Forensics)
-- [cite_start]📅 **Year:** Freshman (Class of 2029) [cite: 35]
+- 📅 **Year:** Freshman (Class of 2029) 
 
 ### 🚀 Learning Goals
-> [cite_start]"My goal for this year is to master the fundamentals of Linux environments and build a strong foundation in Object-Oriented Programming using C++ and Python." [cite: 34]
+> "My goal for this year is to master the fundamentals of Linux environments and build a strong foundation in Object-Oriented Programming using C++ and Python." 
 
 ### 🛠️ Tech Stack & Tools
 * **Languages:** Python, C++, HTML
@@ -20,7 +20,7 @@
 * Gen-AI creativity
 
 ### 📬 Connect with Me
-[cite_start]**LinkedIn:** [www.linkedin.com/in/joydeep-dutta-bcy2] [cite: 33]
+**LinkedIn:** [www.linkedin.com/in/joydeep-dutta-bcy2] 
 
 <!--
 **joydeepd900/joydeepd900** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
