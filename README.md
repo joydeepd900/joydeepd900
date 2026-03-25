@@ -1,5 +1,11 @@
-## Hi there 👋
-
+# Joydeep Dutta
+- Specializing in Cybersecurity and Digital Forensics at VIT as a Fresher
+- Interested in Gen-AI and Linux Environments
+### Programming Languages I'm familiar with:
+* **Python
+* **C++
+* **HTML/CSS
+[LinkedIn:](www.linkedin.com/in/joydeep-dutta-bcy2)
 <!--
 **joydeepd900/joydeepd900** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
